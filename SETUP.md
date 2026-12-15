@@ -27,11 +27,11 @@ Una vez conectada, cada vez que un alumno conteste y presione **"Enviar respuest
 
 > Nota: si alguna vez necesitas volver a desplegar cambios del script, usa "Implementar → Administrar implementaciones → Editar → Nueva versión" para que la misma URL tome los cambios nuevos.
 
-## Tercer Parcial (`tercer-parcial.html`)
+## Tercer Parcial (`index.html`)
 
 - 30 preguntas de opción múltiple (libro *My Expedition 1*, págs. 29, 32, 34-37, 53, 55, 60, 62, 64, 66 y 68).
 - El formulario envía un campo oculto `examen=tercer`; `Code.gs` usa la clave de respuestas del tercer parcial y guarda las filas en una pestaña nueva llamada **Tercer Parcial** (se crea sola al llegar la primera respuesta).
 - Columnas extra: **Aciertos**, **Calificación (0-10)** y **Puntos (de 30%)** (cada acierto = 1%).
-- El Primer Parcial (`index.html`) sigue funcionando igual y escribiendo en la primera hoja.
+- El Primer Parcial (ahora en `primer-parcial.html`) sigue funcionando igual y escribiendo en la primera hoja.
 
 Para activar los cambios: pega el nuevo `Code.gs` en Apps Script y ve a **Implementar → Administrar implementaciones → Editar (lápiz) → Versión: Nueva versión → Implementar**. Así se conserva la misma URL `/exec` que ya usan ambos HTML.

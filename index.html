@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Examen de Primer Parcial Inglés I</title>
+<title>Examen de Tercer Parcial Inglés I</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Baloo+2:wght@600;700&display=swap" rel="stylesheet">
@@ -79,11 +79,11 @@
     border-radius: 20px;
     color: #5a4e68;
   }
-  .badge:nth-child(1) { background: var(--pink); }
-  .badge:nth-child(2) { background: var(--peach); }
-  .badge:nth-child(3) { background: var(--mint); }
-  .badge:nth-child(4) { background: var(--sky); }
-  .badge:nth-child(5) { background: var(--lavender); }
+  .badge:nth-child(5n+1) { background: var(--pink); }
+  .badge:nth-child(5n+2) { background: var(--peach); }
+  .badge:nth-child(5n+3) { background: var(--mint); }
+  .badge:nth-child(5n+4) { background: var(--sky); }
+  .badge:nth-child(5n+5) { background: var(--lavender); }
 
   .datos {
     background: var(--card);
@@ -154,11 +154,11 @@
     display: inline-block;
     box-shadow: 0 5px 0 rgba(0,0,0,0.06);
   }
-  h2:nth-of-type(1) { background: var(--pink); }
-  h2:nth-of-type(2) { background: var(--peach); }
-  h2:nth-of-type(3) { background: var(--mint); }
-  h2:nth-of-type(4) { background: var(--sky); }
-  h2:nth-of-type(5) { background: var(--lavender); }
+  h2:nth-of-type(5n+1) { background: var(--pink); }
+  h2:nth-of-type(5n+2) { background: var(--peach); }
+  h2:nth-of-type(5n+3) { background: var(--mint); }
+  h2:nth-of-type(5n+4) { background: var(--sky); }
+  h2:nth-of-type(5n+5) { background: var(--lavender); }
 
   .pregunta {
     background: var(--card);
@@ -288,18 +288,26 @@
 <div class="wrap">
 
 <div class="card-top">
-  <h1>Examen de Primer Parcial Inglés I</h1>
+  <h1>Examen de Tercer Parcial Inglés I</h1>
   <p class="subtitle">Contesta cada pregunta seleccionando la opción correcta</p>
   <div class="badges">
     <span class="badge">Commands</span>
-    <span class="badge">Ordinal Numbers</span>
+    <span class="badge">Classroom Objects</span>
+    <span class="badge">Colors</span>
+    <span class="badge">Demonstratives</span>
+    <span class="badge">Articles</span>
+    <span class="badge">Adjectives</span>
+    <span class="badge">Occupations</span>
     <span class="badge">Verb To Be</span>
-    <span class="badge">Personal Information</span>
-    <span class="badge">Nouns</span>
+    <span class="badge">Possessive Adjectives</span>
+    <span class="badge">Months &amp; Seasons</span>
+    <span class="badge">WH-Questions</span>
+    <span class="badge">Places</span>
   </div>
 </div>
 
 <form id="examForm">
+<input type="hidden" name="examen" value="tercer">
 
 <div class="datos">
   <div class="datos-grid">
@@ -319,228 +327,226 @@
 </div>
 
 <div class="instrucciones">
-  Lee cada pregunta y selecciona la opción correcta (a, b, c o d). 30 preguntas, calificación final en escala 0-10.
+  Lee cada pregunta y selecciona la opción correcta (a, b, c o d). 30 preguntas (cada una vale 1%, el examen vale 30%). Calificación final en escala 0-10.
   <span class="nota">* Debes escribir tu Apellido Paterno, Apellido Materno y Nombre(s), y contestar las 30 preguntas. El examen no se puede enviar si falta algún dato.</span>
 </div>
 
-<h2>I. COMMANDS</h2>
-
-<div class="pregunta"><p class="texto">1. "Abre la ventana."</p><div class="opciones">
-<label><input type="radio" name="q1" value="a"> a) Sit down</label>
-<label><input type="radio" name="q1" value="b"> b) Close the window</label>
-<label><input type="radio" name="q1" value="c"> c) Open the window</label>
-<label><input type="radio" name="q1" value="d"> d) Open the door</label>
+<h2>I. COMMANDS (p. 29)</h2>
+<div class="pregunta"><p class="texto">1. Complete the classroom rule: "___ your phone in class."</p><div class="opciones">
+<label><input type="radio" name="q1" value="a"> a) Don't use</label>
+<label><input type="radio" name="q1" value="b"> b) Use not</label>
+<label><input type="radio" name="q1" value="c"> c) Not use</label>
+<label><input type="radio" name="q1" value="d"> d) Doesn't use</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">2. "Guarda silencio."</p><div class="opciones">
-<label><input type="radio" name="q2" value="a"> a) Stand up</label>
-<label><input type="radio" name="q2" value="b"> b) Listen</label>
-<label><input type="radio" name="q2" value="c"> c) Walk</label>
-<label><input type="radio" name="q2" value="d"> d) Be quiet</label>
+<div class="pregunta"><p class="texto">2. "___ attention to the teacher."</p><div class="opciones">
+<label><input type="radio" name="q2" value="a"> a) Pay</label>
+<label><input type="radio" name="q2" value="b"> b) Speak</label>
+<label><input type="radio" name="q2" value="c"> c) Listen</label>
+<label><input type="radio" name="q2" value="d"> d) Look</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">3. "Levanta la mano."</p><div class="opciones">
-<label><input type="radio" name="q3" value="a"> a) Sit down</label>
-<label><input type="radio" name="q3" value="b"> b) Raise your hand</label>
-<label><input type="radio" name="q3" value="c"> c) Open your book</label>
-<label><input type="radio" name="q3" value="d"> d) Close your notebook</label>
+<div class="pregunta"><p class="texto">3. Which one is a NEGATIVE command?</p><div class="opciones">
+<label><input type="radio" name="q3" value="a"> a) Write your name at the top.</label>
+<label><input type="radio" name="q3" value="b"> b) Don't run in the hallway.</label>
+<label><input type="radio" name="q3" value="c"> c) Listen to the teacher.</label>
+<label><input type="radio" name="q3" value="d"> d) Take out your notebook.</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">4. "Ponte de pie."</p><div class="opciones">
-<label><input type="radio" name="q4" value="a"> a) Stand up</label>
-<label><input type="radio" name="q4" value="b"> b) Walk</label>
-<label><input type="radio" name="q4" value="c"> c) Run</label>
-<label><input type="radio" name="q4" value="d"> d) Sit down</label>
+<h2>II. CLASSROOM OBJECTS AND COLORS (pp. 32, 34)</h2>
+<div class="pregunta"><p class="texto">4. You use it to cut paper:</p><div class="opciones">
+<label><input type="radio" name="q4" value="a"> a) glue</label>
+<label><input type="radio" name="q4" value="b"> b) eraser</label>
+<label><input type="radio" name="q4" value="c"> c) scissors</label>
+<label><input type="radio" name="q4" value="d"> d) ruler</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">5. "Siéntate."</p><div class="opciones">
-<label><input type="radio" name="q5" value="a"> a) Open the door</label>
-<label><input type="radio" name="q5" value="b"> b) Stand up</label>
-<label><input type="radio" name="q5" value="c"> c) Sit down</label>
-<label><input type="radio" name="q5" value="d"> d) Jump</label>
+<div class="pregunta"><p class="texto">5. You use it to make your pencil sharp:</p><div class="opciones">
+<label><input type="radio" name="q5" value="a"> a) crayons</label>
+<label><input type="radio" name="q5" value="b"> b) highlighter</label>
+<label><input type="radio" name="q5" value="c"> c) globe</label>
+<label><input type="radio" name="q5" value="d"> d) sharpener</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">6. "Escucha con atención."</p><div class="opciones">
-<label><input type="radio" name="q6" value="a"> a) Speak loudly</label>
-<label><input type="radio" name="q6" value="b"> b) Write slowly</label>
-<label><input type="radio" name="q6" value="c"> c) Read quickly</label>
-<label><input type="radio" name="q6" value="d"> d) Listen carefully</label>
+<div class="pregunta"><p class="texto">6. "What color is the sun?"</p><div class="opciones">
+<label><input type="radio" name="q6" value="a"> a) It's yellow.</label>
+<label><input type="radio" name="q6" value="b"> b) They're yellow.</label>
+<label><input type="radio" name="q6" value="c"> c) Is yellow.</label>
+<label><input type="radio" name="q6" value="d"> d) It's blue.</label>
 </div></div>
 
-<h2>II. ORDINAL NUMBERS</h2>
-
-<div class="pregunta"><p class="texto">7. 1st in English is:</p><div class="opciones">
-<label><input type="radio" name="q7" value="a"> a) one</label>
-<label><input type="radio" name="q7" value="b"> b) first</label>
-<label><input type="radio" name="q7" value="c"> c) once</label>
-<label><input type="radio" name="q7" value="d"> d) won</label>
+<div class="pregunta"><p class="texto">7. "What color are the carrots?"</p><div class="opciones">
+<label><input type="radio" name="q7" value="a"> a) It's orange.</label>
+<label><input type="radio" name="q7" value="b"> b) They orange.</label>
+<label><input type="radio" name="q7" value="c"> c) Are orange.</label>
+<label><input type="radio" name="q7" value="d"> d) They're orange.</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">8. 3rd in English is:</p><div class="opciones">
-<label><input type="radio" name="q8" value="a"> a) third</label>
-<label><input type="radio" name="q8" value="b"> b) tree</label>
-<label><input type="radio" name="q8" value="c"> c) thirty</label>
-<label><input type="radio" name="q8" value="d"> d) three</label>
+<h2>III. DEMONSTRATIVES AND ARTICLES (pp. 35, 36)</h2>
+<div class="pregunta"><p class="texto">8. ___ is a pencil. (near / one)</p><div class="opciones">
+<label><input type="radio" name="q8" value="a"> a) That</label>
+<label><input type="radio" name="q8" value="b"> b) This</label>
+<label><input type="radio" name="q8" value="c"> c) These</label>
+<label><input type="radio" name="q8" value="d"> d) Those</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">9. 5th in English is:</p><div class="opciones">
-<label><input type="radio" name="q9" value="a"> a) fived</label>
-<label><input type="radio" name="q9" value="b"> b) fives</label>
-<label><input type="radio" name="q9" value="c"> c) five</label>
-<label><input type="radio" name="q9" value="d"> d) fifth</label>
+<div class="pregunta"><p class="texto">9. ___ are markers. (far / two or more)</p><div class="opciones">
+<label><input type="radio" name="q9" value="a"> a) Those</label>
+<label><input type="radio" name="q9" value="b"> b) These</label>
+<label><input type="radio" name="q9" value="c"> c) That</label>
+<label><input type="radio" name="q9" value="d"> d) This</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">10. 8th in English is:</p><div class="opciones">
-<label><input type="radio" name="q10" value="a"> a) eighty</label>
-<label><input type="radio" name="q10" value="b"> b) eight</label>
-<label><input type="radio" name="q10" value="c"> c) eighth</label>
-<label><input type="radio" name="q10" value="d"> d) eightieth</label>
+<div class="pregunta"><p class="texto">10. ___ flowers are beautiful. (near)</p><div class="opciones">
+<label><input type="radio" name="q10" value="a"> a) That</label>
+<label><input type="radio" name="q10" value="b"> b) Those</label>
+<label><input type="radio" name="q10" value="c"> c) These</label>
+<label><input type="radio" name="q10" value="d"> d) This</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">11. Complete: first, second, ___, fourth</p><div class="opciones">
-<label><input type="radio" name="q11" value="a"> a) third</label>
-<label><input type="radio" name="q11" value="b"> b) threeth</label>
-<label><input type="radio" name="q11" value="c"> c) thirder</label>
-<label><input type="radio" name="q11" value="d"> d) three</label>
+<div class="pregunta"><p class="texto">11. That is ___ eraser.</p><div class="opciones">
+<label><input type="radio" name="q11" value="a"> a) these</label>
+<label><input type="radio" name="q11" value="b"> b) those</label>
+<label><input type="radio" name="q11" value="c"> c) a</label>
+<label><input type="radio" name="q11" value="d"> d) an</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">12. "My birthday is in the ___ month." (9)</p><div class="opciones">
-<label><input type="radio" name="q12" value="a"> a) nines</label>
-<label><input type="radio" name="q12" value="b"> b) ninth</label>
-<label><input type="radio" name="q12" value="c"> c) nineth</label>
-<label><input type="radio" name="q12" value="d"> d) nine</label>
+<div class="pregunta"><p class="texto">12. This is a book. ___ book is blue.</p><div class="opciones">
+<label><input type="radio" name="q12" value="a"> a) Those</label>
+<label><input type="radio" name="q12" value="b"> b) An</label>
+<label><input type="radio" name="q12" value="c"> c) The</label>
+<label><input type="radio" name="q12" value="d"> d) A</label>
 </div></div>
 
-<h2>III. VERB TO BE</h2>
-
-<div class="pregunta"><p class="texto">13. I ___ a student.</p><div class="opciones">
-<label><input type="radio" name="q13" value="a"> a) is</label>
-<label><input type="radio" name="q13" value="b"> b) are</label>
-<label><input type="radio" name="q13" value="c"> c) be</label>
-<label><input type="radio" name="q13" value="d"> d) am</label>
+<h2>IV. ADJECTIVES (pp. 36, 37)</h2>
+<div class="pregunta"><p class="texto">13. Choose the correct option:</p><div class="opciones">
+<label><input type="radio" name="q13" value="a"> a) a table small</label>
+<label><input type="radio" name="q13" value="b"> b) small a table</label>
+<label><input type="radio" name="q13" value="c"> c) a smalls table</label>
+<label><input type="radio" name="q13" value="d"> d) a small table</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">14. She ___ from Mexico.</p><div class="opciones">
-<label><input type="radio" name="q14" value="a"> a) be</label>
-<label><input type="radio" name="q14" value="b"> b) am</label>
-<label><input type="radio" name="q14" value="c"> c) is</label>
-<label><input type="radio" name="q14" value="d"> d) are</label>
+<div class="pregunta"><p class="texto">14. Choose the correct sentence:</p><div class="opciones">
+<label><input type="radio" name="q14" value="a"> a) The dogs is big.</label>
+<label><input type="radio" name="q14" value="b"> b) The bigs dogs are.</label>
+<label><input type="radio" name="q14" value="c"> c) The dogs are big.</label>
+<label><input type="radio" name="q14" value="d"> d) The dogs are bigs.</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">15. We ___ in English class.</p><div class="opciones">
-<label><input type="radio" name="q15" value="a"> a) are</label>
-<label><input type="radio" name="q15" value="b"> b) be</label>
-<label><input type="radio" name="q15" value="c"> c) am</label>
-<label><input type="radio" name="q15" value="d"> d) is</label>
+<div class="pregunta"><p class="texto">15. Order the words: "beautiful / these / pictures / are"</p><div class="opciones">
+<label><input type="radio" name="q15" value="a"> a) These beautiful are pictures.</label>
+<label><input type="radio" name="q15" value="b"> b) These are beautiful pictures.</label>
+<label><input type="radio" name="q15" value="c"> c) Are beautiful these pictures.</label>
+<label><input type="radio" name="q15" value="d"> d) Pictures these are beautiful.</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">16. They ___ my friends.</p><div class="opciones">
-<label><input type="radio" name="q16" value="a"> a) is</label>
-<label><input type="radio" name="q16" value="b"> b) are</label>
-<label><input type="radio" name="q16" value="c"> c) be</label>
-<label><input type="radio" name="q16" value="d"> d) am</label>
+<h2>V. OCCUPATIONS AND VERB TO BE (pp. 53, 55, 62)</h2>
+<div class="pregunta"><p class="texto">16. A person who cuts and sells meat is a:</p><div class="opciones">
+<label><input type="radio" name="q16" value="a"> a) butcher</label>
+<label><input type="radio" name="q16" value="b"> b) mechanic</label>
+<label><input type="radio" name="q16" value="c"> c) baker</label>
+<label><input type="radio" name="q16" value="d"> d) florist</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">17. Negative of "You are late."</p><div class="opciones">
-<label><input type="radio" name="q17" value="a"> a) You amn't late.</label>
-<label><input type="radio" name="q17" value="b"> b) You not late.</label>
-<label><input type="radio" name="q17" value="c"> c) You isn't late.</label>
-<label><input type="radio" name="q17" value="d"> d) You aren't late.</label>
+<div class="pregunta"><p class="texto">17. A person who flies an airplane is a:</p><div class="opciones">
+<label><input type="radio" name="q17" value="a"> a) cook</label>
+<label><input type="radio" name="q17" value="b"> b) pilot</label>
+<label><input type="radio" name="q17" value="c"> c) gardener</label>
+<label><input type="radio" name="q17" value="d"> d) lawyer</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">18. Question form: "___ you students?"</p><div class="opciones">
-<label><input type="radio" name="q18" value="a"> a) Are</label>
-<label><input type="radio" name="q18" value="b"> b) Be</label>
-<label><input type="radio" name="q18" value="c"> c) Is</label>
-<label><input type="radio" name="q18" value="d"> d) Am</label>
+<div class="pregunta"><p class="texto">18. "Are you an accountant?" (No)</p><div class="opciones">
+<label><input type="radio" name="q18" value="a"> a) No, I'm not.</label>
+<label><input type="radio" name="q18" value="b"> b) No, I amn't.</label>
+<label><input type="radio" name="q18" value="c"> c) No, I not.</label>
+<label><input type="radio" name="q18" value="d"> d) No, you aren't.</label>
 </div></div>
 
-<h2>IV. PERSONAL INFORMATION</h2>
-
-<div class="pregunta"><p class="texto">19. "What's your name?"</p><div class="opciones">
-<label><input type="radio" name="q19" value="a"> a) I'm fourteen.</label>
-<label><input type="radio" name="q19" value="b"> b) It's 555-1234.</label>
-<label><input type="radio" name="q19" value="c"> c) My name is Carlos.</label>
-<label><input type="radio" name="q19" value="d"> d) I'm from Puebla.</label>
+<div class="pregunta"><p class="texto">19. "Is your mom a physician?" (Yes)</p><div class="opciones">
+<label><input type="radio" name="q19" value="a"> a) Yes, she is.</label>
+<label><input type="radio" name="q19" value="b"> b) Yes, he is.</label>
+<label><input type="radio" name="q19" value="c"> c) Yes, she's.</label>
+<label><input type="radio" name="q19" value="d"> d) Yes, she are.</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">20. "How old are you?"</p><div class="opciones">
-<label><input type="radio" name="q20" value="a"> a) My name is Ana.</label>
-<label><input type="radio" name="q20" value="b"> b) I'm thirteen years old.</label>
-<label><input type="radio" name="q20" value="c"> c) I'm from Mexico.</label>
-<label><input type="radio" name="q20" value="d"> d) My last name is López.</label>
+<div class="pregunta"><p class="texto">20. "What do you do?"</p><div class="opciones">
+<label><input type="radio" name="q20" value="a"> a) I'm fine, thanks.</label>
+<label><input type="radio" name="q20" value="b"> b) I'm 17 years old.</label>
+<label><input type="radio" name="q20" value="c"> c) I'm a student.</label>
+<label><input type="radio" name="q20" value="d"> d) I'm from Mexico.</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">21. "Where are you from?"</p><div class="opciones">
-<label><input type="radio" name="q21" value="a"> a) I'm fine.</label>
-<label><input type="radio" name="q21" value="b"> b) My name is Luis.</label>
-<label><input type="radio" name="q21" value="c"> c) I'm ten.</label>
-<label><input type="radio" name="q21" value="d"> d) I'm from Puebla.</label>
+<h2>VI. POSSESSIVE ADJECTIVES (pp. 60, 62)</h2>
+<div class="pregunta"><p class="texto">21. This is my sister. ___ name is Maria.</p><div class="opciones">
+<label><input type="radio" name="q21" value="a"> a) Their</label>
+<label><input type="radio" name="q21" value="b"> b) Her</label>
+<label><input type="radio" name="q21" value="c"> c) His</label>
+<label><input type="radio" name="q21" value="d"> d) Its</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">22. "What's your phone number?"</p><div class="opciones">
-<label><input type="radio" name="q22" value="a"> a) It's 222-555-1234.</label>
-<label><input type="radio" name="q22" value="b"> b) I'm from Oaxaca.</label>
-<label><input type="radio" name="q22" value="c"> c) I'm eleven.</label>
-<label><input type="radio" name="q22" value="d"> d) My name is Juan.</label>
+<div class="pregunta"><p class="texto">22. We are students. ___ teacher is Mr. López.</p><div class="opciones">
+<label><input type="radio" name="q22" value="a"> a) Their</label>
+<label><input type="radio" name="q22" value="b"> b) My</label>
+<label><input type="radio" name="q22" value="c"> c) Our</label>
+<label><input type="radio" name="q22" value="d"> d) Your</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">23. "What's your last name?"</p><div class="opciones">
-<label><input type="radio" name="q23" value="a"> a) I'm from Puebla.</label>
-<label><input type="radio" name="q23" value="b"> b) My last name is Hernández.</label>
-<label><input type="radio" name="q23" value="c"> c) My name is Pedro.</label>
-<label><input type="radio" name="q23" value="d"> d) I'm twelve.</label>
+<div class="pregunta"><p class="texto">23. The dog is in ___ house.</p><div class="opciones">
+<label><input type="radio" name="q23" value="a"> a) it's</label>
+<label><input type="radio" name="q23" value="b"> b) its'</label>
+<label><input type="radio" name="q23" value="c"> c) it</label>
+<label><input type="radio" name="q23" value="d"> d) its</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">24. To ask someone's name you say:</p><div class="opciones">
-<label><input type="radio" name="q24" value="a"> a) How old are you?</label>
-<label><input type="radio" name="q24" value="b"> b) How are you?</label>
-<label><input type="radio" name="q24" value="c"> c) What's your name?</label>
-<label><input type="radio" name="q24" value="d"> d) Where are you from?</label>
+<div class="pregunta"><p class="texto">24. These are my best friends. ___ names are George and Luke.</p><div class="opciones">
+<label><input type="radio" name="q24" value="a"> a) They're</label>
+<label><input type="radio" name="q24" value="b"> b) There</label>
+<label><input type="radio" name="q24" value="c"> c) Their</label>
+<label><input type="radio" name="q24" value="d"> d) Them</label>
 </div></div>
 
-<h2>V. NOUNS: SINGULAR AND PLURAL</h2>
-
-<div class="pregunta"><p class="texto">25. Plural of "book":</p><div class="opciones">
-<label><input type="radio" name="q25" value="a"> a) bookies</label>
-<label><input type="radio" name="q25" value="b"> b) bookz</label>
-<label><input type="radio" name="q25" value="c"> c) bookes</label>
-<label><input type="radio" name="q25" value="d"> d) books</label>
+<h2>VII. MONTHS, SEASONS AND WH-QUESTIONS (pp. 64, 66)</h2>
+<div class="pregunta"><p class="texto">25. Which sentence is written correctly?</p><div class="opciones">
+<label><input type="radio" name="q25" value="a"> a) My birthday is in march, in spring.</label>
+<label><input type="radio" name="q25" value="b"> b) My birthday is in March, in spring.</label>
+<label><input type="radio" name="q25" value="c"> c) My birthday is in March, in Spring.</label>
+<label><input type="radio" name="q25" value="d"> d) My birthday is in march, in Spring.</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">26. Plural of "box":</p><div class="opciones">
-<label><input type="radio" name="q26" value="a"> a) boxes</label>
-<label><input type="radio" name="q26" value="b"> b) boxies</label>
-<label><input type="radio" name="q26" value="c"> c) boxen</label>
-<label><input type="radio" name="q26" value="d"> d) boxs</label>
+<div class="pregunta"><p class="texto">26. "When is Christmas?"</p><div class="opciones">
+<label><input type="radio" name="q26" value="a"> a) It's in December 25th.</label>
+<label><input type="radio" name="q26" value="b"> b) It's on December 25th.</label>
+<label><input type="radio" name="q26" value="c"> c) It's at December 25th.</label>
+<label><input type="radio" name="q26" value="d"> d) It's December 25th on.</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">27. Plural of "city":</p><div class="opciones">
-<label><input type="radio" name="q27" value="a"> a) cityes</label>
-<label><input type="radio" name="q27" value="b"> b) cities</label>
-<label><input type="radio" name="q27" value="c"> c) citie</label>
-<label><input type="radio" name="q27" value="d"> d) citys</label>
+<div class="pregunta"><p class="texto">27. "___ is your mom?" — "She's at the hospital."</p><div class="opciones">
+<label><input type="radio" name="q27" value="a"> a) Where</label>
+<label><input type="radio" name="q27" value="b"> b) What time</label>
+<label><input type="radio" name="q27" value="c"> c) Who</label>
+<label><input type="radio" name="q27" value="d"> d) When</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">28. Plural of "child":</p><div class="opciones">
-<label><input type="radio" name="q28" value="a"> a) childs</label>
-<label><input type="radio" name="q28" value="b"> b) childes</label>
-<label><input type="radio" name="q28" value="c"> c) children</label>
-<label><input type="radio" name="q28" value="d"> d) childrens</label>
+<div class="pregunta"><p class="texto">28. Choose the question with the correct word order:</p><div class="opciones">
+<label><input type="radio" name="q28" value="a"> a) Is where the bank?</label>
+<label><input type="radio" name="q28" value="b"> b) Where is the bank?</label>
+<label><input type="radio" name="q28" value="c"> c) Where the bank is?</label>
+<label><input type="radio" name="q28" value="d"> d) The bank where is?</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">29. Singular of "women":</p><div class="opciones">
-<label><input type="radio" name="q29" value="a"> a) womans</label>
-<label><input type="radio" name="q29" value="b"> b) womane</label>
-<label><input type="radio" name="q29" value="c"> c) womens</label>
-<label><input type="radio" name="q29" value="d"> d) woman</label>
+<h2>VIII. PLACES IN THE COMMUNITY (p. 68)</h2>
+<div class="pregunta"><p class="texto">29. You buy medicine at the:</p><div class="opciones">
+<label><input type="radio" name="q29" value="a"> a) stadium</label>
+<label><input type="radio" name="q29" value="b"> b) gym</label>
+<label><input type="radio" name="q29" value="c"> c) bakery</label>
+<label><input type="radio" name="q29" value="d"> d) pharmacy</label>
 </div></div>
 
-<div class="pregunta"><p class="texto">30. Singular of "mice":</p><div class="opciones">
-<label><input type="radio" name="q30" value="a"> a) micee</label>
-<label><input type="radio" name="q30" value="b"> b) mouse</label>
-<label><input type="radio" name="q30" value="c"> c) mices</label>
-<label><input type="radio" name="q30" value="d"> d) mouses</label>
+<div class="pregunta"><p class="texto">30. You buy pencils, notebooks and paper at the:</p><div class="opciones">
+<label><input type="radio" name="q30" value="a"> a) hardware store</label>
+<label><input type="radio" name="q30" value="b"> b) gas station</label>
+<label><input type="radio" name="q30" value="c"> c) butcher shop</label>
+<label><input type="radio" name="q30" value="d"> d) stationery store</label>
 </div></div>
 
 <button type="submit" id="enviar">
@@ -557,7 +563,7 @@
 
 <script>
   // Reemplaza esta URL con la de tu implementación de Google Apps Script (Deploy > Web app).
-  var SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwTiO6rBDB6VISPOdxv9iTWbddvR3Uu15u_3ia2dK-WNKcrqYHDFmqs25nTwZQyGYmEGQ/exec";
+  var SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwHbxnsCKwZN-kWS27j9QBmLfTSbL7AI6hEIj2GRAjNy7-GOrruwUHpqbDYLIIldrkx6w/exec";
   var TOTAL_PREGUNTAS = 30;
 
   var form = document.getElementById('examForm');
