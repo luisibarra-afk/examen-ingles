@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Examen de Tercer Parcial Inglés I</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Baloo+2:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-1: #fdf1f8;
+    --bg-2: #eef3ff;
+    --card: #ffffff;
+    --pink: #ffd7e8;
+    --pink-dark: #f4a9c7;
+    --peach: #ffe6c7;
+    --peach-dark: #f0bf85;
+    --mint: #d4f5e3;
+    --mint-dark: #8fdab0;
+    --sky: #d9ecff;
+    --sky-dark: #93c3f2;
+    --lavender: #e7ddfb;
+    --lavender-dark: #c3a8ef;
+    --ink: #4c4458;
+    --ink-soft: #7a7188;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    font-family: 'Quicksand', Arial, sans-serif;
+    background: linear-gradient(160deg, var(--bg-1), var(--bg-2));
+    min-height: 100vh;
+    margin: 0;
+    padding: 30px 14px 60px;
+    color: var(--ink);
+  }
+
+  .wrap {
+    max-width: 850px;
+    margin: 0 auto;
+  }
+
+  .card-top {
+    background: var(--card);
+    border-radius: 28px;
+    padding: 28px 30px;
+    margin-bottom: 22px;
+    box-shadow: 0 10px 0 #f0e3f2, 0 16px 30px rgba(170, 140, 200, 0.18);
+    text-align: center;
+  }
+
+  h1 {
+    font-family: 'Baloo 2', cursive;
+    font-size: 2em;
+    margin: 0 0 8px;
+    color: #9b6fc9;
+  }
+
+  .subtitle {
+    margin: 0;
+    color: var(--ink-soft);
+    font-weight: 600;
+    font-size: 0.95em;
+  }
+
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 14px;
+  }
+  .badge {
+    font-size: 0.78em;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 20px;
+    color: #5a4e68;
+  }
+  .badge:nth-child(5n+1) { background: var(--pink); }
+  .badge:nth-child(5n+2) { background: var(--peach); }
+  .badge:nth-child(5n+3) { background: var(--mint); }
+  .badge:nth-child(5n+4) { background: var(--sky); }
+  .badge:nth-child(5n+5) { background: var(--lavender); }
+
+  .datos {
+    background: var(--card);
+    border-radius: 24px;
+    padding: 20px 24px;
+    margin-bottom: 18px;
+    box-shadow: 0 8px 0 #eef0fb, 0 14px 24px rgba(150, 160, 210, 0.15);
+  }
+  .datos-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px 20px;
+  }
+  .datos label {
+    display: block;
+    font-weight: 700;
+    font-size: 0.85em;
+    margin-bottom: 6px;
+    color: var(--ink-soft);
+  }
+  .datos label .req {
+    color: #e0608a;
+  }
+  .datos input[type=text] {
+    width: 100%;
+    padding: 10px 14px;
+    font-family: 'Quicksand', Arial, sans-serif;
+    font-size: 1em;
+    font-weight: 600;
+    border: 2px solid var(--lavender);
+    border-radius: 14px;
+    background: #faf8ff;
+    color: var(--ink);
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  .datos input[type=text]:focus {
+    border-color: var(--lavender-dark);
+  }
+  .datos input.campo-error {
+    border-color: #e0608a;
+    background: #fff3f6;
+  }
+
+  .instrucciones {
+    background: var(--mint);
+    border-radius: 20px;
+    padding: 14px 20px;
+    font-weight: 600;
+    font-size: 0.9em;
+    margin-bottom: 26px;
+    color: #3e6e57;
+  }
+  .instrucciones .nota {
+    display: block;
+    margin-top: 6px;
+    font-size: 0.92em;
+    color: #2f5c47;
+  }
+
+  h2 {
+    font-family: 'Baloo 2', cursive;
+    color: #5a4e68;
+    padding: 12px 22px;
+    font-size: 1.15em;
+    border-radius: 20px;
+    margin: 34px 0 16px;
+    display: inline-block;
+    box-shadow: 0 5px 0 rgba(0,0,0,0.06);
+  }
+  h2:nth-of-type(5n+1) { background: var(--pink); }
+  h2:nth-of-type(5n+2) { background: var(--peach); }
+  h2:nth-of-type(5n+3) { background: var(--mint); }
+  h2:nth-of-type(5n+4) { background: var(--sky); }
+  h2:nth-of-type(5n+5) { background: var(--lavender); }
+
+  .pregunta {
+    background: var(--card);
+    border-radius: 20px;
+    padding: 16px 20px;
+    margin: 14px 0;
+    box-shadow: 0 6px 0 #f0eefa, 0 10px 18px rgba(170, 160, 210, 0.12);
+    transition: box-shadow 0.2s;
+  }
+  .pregunta.sin-responder {
+    box-shadow: 0 0 0 3px #f4a9c7, 0 6px 0 #f0eefa, 0 10px 18px rgba(170, 160, 210, 0.12);
+  }
+  .pregunta p.texto {
+    font-weight: 700;
+    margin: 0 0 10px 0;
+    color: var(--ink);
+  }
+  .opciones {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .opciones label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 14px;
+    border-radius: 14px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95em;
+    transition: background 0.15s;
+  }
+  .opciones label:hover {
+    background: #f6f2fc;
+  }
+  .opciones input {
+    width: 18px;
+    height: 18px;
+    accent-color: #b98ee0;
+    cursor: pointer;
+  }
+
+  footer {
+    text-align: center;
+    margin-top: 40px;
+    font-weight: 600;
+    color: var(--ink-soft);
+  }
+
+  #enviar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 36px auto 12px;
+    padding: 16px 48px;
+    font-family: 'Baloo 2', cursive;
+    font-size: 1.15em;
+    font-weight: 700;
+    color: #ffffff;
+    background: linear-gradient(180deg, #c9a4ef, #a876de);
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 7px 0 #8a5cc0, 0 12px 20px rgba(140, 100, 190, 0.35);
+    transition: transform 0.08s, box-shadow 0.08s;
+  }
+  #enviar:hover {
+    filter: brightness(1.04);
+  }
+  #enviar:active {
+    transform: translateY(5px);
+    box-shadow: 0 2px 0 #8a5cc0, 0 4px 10px rgba(140, 100, 190, 0.3);
+  }
+  #enviar:disabled {
+    background: #cfc7da;
+    box-shadow: 0 7px 0 #b3abc0;
+    cursor: not-allowed;
+  }
+
+  .spinner {
+    width: 18px;
+    height: 18px;
+    border: 3px solid rgba(255,255,255,0.5);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: girar 0.7s linear infinite;
+  }
+  @keyframes girar {
+    to { transform: rotate(360deg); }
+  }
+
+  #mensaje {
+    text-align: center;
+    font-weight: 700;
+    margin-top: 6px;
+    white-space: pre-line;
+  }
+
+  @media print {
+    body { background: #fff; }
+    .card-top, .datos, .instrucciones, .pregunta { box-shadow: none; }
+    h2 { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    #enviar { display: none; }
+  }
+
+  @media (max-width: 600px) {
+    body { padding: 16px 10px 50px; }
+    .card-top { padding: 20px 18px; border-radius: 22px; }
+    h1 { font-size: 1.4em; }
+    .subtitle { font-size: 0.88em; }
+    .badge { font-size: 0.72em; padding: 5px 11px; }
+    .datos { padding: 16px 18px; border-radius: 20px; }
+    .datos-grid { grid-template-columns: 1fr; gap: 14px; }
+    .datos input[type=text] { font-size: 16px; padding: 12px 14px; }
+    .instrucciones { padding: 12px 16px; font-size: 0.88em; }
+    h2 { font-size: 1em; padding: 10px 18px; margin: 26px 0 12px; }
+    .pregunta { padding: 14px 16px; border-radius: 16px; }
+    .opciones label { padding: 11px 12px; font-size: 1em; }
+    .opciones input { width: 20px; height: 20px; flex-shrink: 0; }
+    #enviar { width: 100%; padding: 16px 20px; font-size: 1.05em; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="card-top">
+  <h1>Examen de Tercer Parcial Inglés I</h1>
+  <p class="subtitle">Contesta cada pregunta seleccionando la opción correcta</p>
+  <div class="badges">
+    <span class="badge">Commands</span>
+    <span class="badge">Classroom Objects</span>
+    <span class="badge">Colors</span>
+    <span class="badge">Demonstratives</span>
+    <span class="badge">Articles</span>
+    <span class="badge">Adjectives</span>
+    <span class="badge">Occupations</span>
+    <span class="badge">Verb To Be</span>
+    <span class="badge">Possessive Adjectives</span>
+    <span class="badge">Months &amp; Seasons</span>
+    <span class="badge">WH-Questions</span>
+    <span class="badge">Places</span>
+  </div>
+</div>
+
+<form id="examForm">
+<input type="hidden" name="examen" value="tercer">
+
+<div class="datos">
+  <div class="datos-grid">
+    <div>
+      <label>Apellido Paterno <span class="req">*</span></label>
+      <input type="text" name="apellido_paterno">
+    </div>
+    <div>
+      <label>Apellido Materno <span class="req">*</span></label>
+      <input type="text" name="apellido_materno">
+    </div>
+    <div>
+      <label>Nombre(s) <span class="req">*</span></label>
+      <input type="text" name="nombres">
+    </div>
+  </div>
+</div>
+
+<div class="instrucciones">
+  Lee cada pregunta y selecciona la opción correcta (a, b, c o d). 30 preguntas (cada una vale 1%, el examen vale 30%). Calificación final en escala 0-10.
+  <span class="nota">* Debes escribir tu Apellido Paterno, Apellido Materno y Nombre(s), y contestar las 30 preguntas. El examen no se puede enviar si falta algún dato.</span>
+</div>
+
+<h2>I. COMMANDS (p. 29)</h2>
+<div class="pregunta"><p class="texto">1. Complete the classroom rule: "___ your phone in class."</p><div class="opciones">
+<label><input type="radio" name="q1" value="a"> a) Don't use</label>
+<label><input type="radio" name="q1" value="b"> b) Use not</label>
+<label><input type="radio" name="q1" value="c"> c) Not use</label>
+<label><input type="radio" name="q1" value="d"> d) Doesn't use</label>
+</div></div>
+
+<div class="pregunta"><p class="texto">2. "___ attention to the teacher."</p><div class="opciones">
+<label><input type="radio" name="q2" value="a"> a) Pay</label>
+<label><input type="radio" name="q2" value="b"> b) Speak</label>
+<label><input type="radio" name="q2" value="c"> c) Listen</label>
+<label><input type="radio" name="q2" value="d"> d) Look</label>
+</div></div>
+
+<div class="pregunta"><p class="texto">3. Which one is a NEGATIVE command?</p><div class="opciones">
+<label><input type="radio" name="q3" value="a"> a) Write your name at the top.</label>
+<label><input type="radio" name="q3" value="b"> b) Don't run in the hallway.</label>
+<label><input type="radio" name="q3" value="c"> c) Listen to the teacher.</label>
+<label><input type="radio" name="q3" value="d"> d) Take out your notebook.</label>
+</div></div>
+
+<h2>II. CLASSROOM OBJECTS AND COLORS (pp. 32, 34)</h2>
+<div class="pregunta"><p class="texto">4. You use it to cut paper:</p><div class="opciones">
+<label><input type="radio" name="q4" value="a"> a) glue</label>
+<label><input type="radio" name="q4" value="b"> b) eraser</label>
+<label><input type="radio" name="q4" value="c"> c) scissors</label>
+<label><input type="radio" name="q4" value="d"> d) ruler</label>
+</div></div>
+
+<div class="pregunta"><p class="texto">5. You use it to make your pencil sharp:</p><div class="opciones">
+<label><input type="radio" name="q5" value="a"> a) crayons</label>
+<label><input type="radio" name="q5" value="b"> b) highlighter</label>
+<label><input type="radio" name="q5" value="c"> c) globe</label>
+<label><input type="radio" name="q5" value="d"> d) sharpener</label>
+</div></div>
+
+<div class="pregunta"><p class="texto">6. "What color is the sun?"</p><div class="opciones">
+<label><input type="radio" name="q6" value="a"> a) It's yellow.</label>
+<label><input type="radio" name="q6" value="b"> b) They're yellow.</label>
+<label><input type="radio" name="q6" value="c"> c) Is yellow.</label>
+<label><input type="radio" name="q6" value="d"> d) It's blue.</label>
+</div></div>
+
+<div class="pregunta"><p class="texto">7. "What color are the carrots?"</p><div class="opciones">
+<label><input type="radio" name="q7" value="a"> a) It's orange.</label>
+<label><input type="radio" name="q7" value="b"> b) They orange.</label>
+<label><input type="radio" name="q7" value="c"> c) Are orange.</label>
+<label><input type="radio" name="q7" value="d"> d) They're orange.</label>
+</div></div>
+
+<h2>III. DEMONSTRATIVES AND ARTICLES (pp. 35, 36)</h2>
+<div class="pregunta"><p class="texto">8. ___ is a pencil. (near / one)</p><div class="opciones">
+<label><input type="radio" name="q8" value="a"> a) That</label>
+<label><input type="radio" name="q8" value="b"> b) This</label>
+<label><input type="radio" name="q8" value="c"> c) These</label>
+<label><input type="radio" name="q8" value="d"> d) Those</label>
+</div></div>
+
+<div class="pregunta"><p class="texto">9. ___ are markers. (far / two or more)</p><div class="opciones">
+<label><input type="radio" name="q9" value="a"> a) Those</label>
+<label><input type="radio" name="q9" value="b"> b) These</label>
+<label><input type="radio" name="q9" value="c"> c) That</label>
+<label><input type="radio" name="q9" value="d"> d) This</label>
+</div></div>
+
+<div class="pregunta"><p class="texto">10. ___ flowers are beautiful. (near)</p><div class="opciones">
+<label><input type="radio" name="q10" value="a"> a) That</label>
+<label><input type="radio" name="q10" value="b"> b) Those</label>
+<label><input type="radio" name="q10" value="c"> c) These</label>
+<label><input type="radio" name="q10" value="d"> d) This</label>
+</div></div>
+
+<div class="pregunta"><p class="texto">11. That is ___ eraser.</p><div class="opciones">
+<label><input type="radio" name="q11" value="a"> a) these</label>
+<label><input type="radio" name="q11" value="b"> b) those</label>
+<label><input type="radio" name="q11" value="c"> c) a</label>
+<label><input type="radio" name="q11" value="d"> d) an</label>
+</div></div>
+
+<div class="pregunta"><p class="texto">12. This is a book. ___ book is blue.</p><div class="opciones">
+<label><input type="radio" name="q12" value="a"> a) Those</label>
+<label><input type="radio" name="q12" value="b"> b) An</label>
+<label><input type="radio" name="q12" value="c"> c) The</label>
+<label><input type="radio" name="q12" value="d"> d) A</label>
+</div></div>
+
+<h2>IV. ADJECTIVES (pp. 36, 37)</h2>
+<div class="pregunta"><p class="texto">13. Choose the correct option:</p><div class="opciones">
+<label><input type="radio" name="q13" value="a"> a) a table small</label>
+<label><input type="radio" name="q13" value="b"> b) small a table</label>
+<label><input type="radio" name="q13" value="c"> c) a smalls table</label>
+<label><input type="radio" name="q13" value="d"> d) a small table</label>
+</div></div>
+
+<div class="pregunta"><p class="texto">14. Choose the correct sentence:</p><div class="opciones">
+<label><input type="radio" name="q14" value="a"> a) The dogs is big.</label>
+<label><input type="radio" name="q14" value="b"> b) The bigs dogs are.</label>
+<label><input type="radio" name="q14" value="c"> c) The dogs are big.</label>
+<label><input type="radio" name="q14" value="d"> d) The dogs are bigs.</label>
+</div></div>
+
+<div class="pregunta"><p class="texto">15. Order the words: "beautiful / these / pictures / are"</p><div class="opciones">
+<label><input type="radio" name="q15" value="a"> a) These beautiful are pictures.</label>
+<label><input type="radio" name="q15" value="b"> b) These are beautiful pictures.</label>
+<label><input type="radio" name="q15" value="c"> c) Are beautiful these pictures.</label>
+<label><input type="radio" name="q15" value="d"> d) Pictures these are beautiful.</label>
+</div></div>
+
+<h2>V. OCCUPATIONS AND VERB TO BE (pp. 53, 55, 62)</h2>
+<div class="pregunta"><p class="texto">16. A person who cuts and sells meat is a:</p><div class="opciones">
+<label><input type="radio" name="q16" value="a"> a) butcher</label>
+<label><input type="radio" name="q16" value="b"> b) mechanic</label>
+<label><input type="radio" name="q16" value="c"> c) baker</label>
+<label><input type="radio" name="q16" value="d"> d) florist</label>
+</div></div>
+
+<div class="pregunta"><p class="texto">17. A person who flies an airplane is a:</p><div class="opciones">
+<label><input type="radio" name="q17" value="a"> a) cook</label>
+<label><input type="radio" name="q17" value="b"> b) pilot</label>
+<label><input type="radio" name="q17" value="c"> c) gardener</label>
+<label><input type="radio" name="q17" value="d"> d) lawyer</label>
+</div></div>
+
+<div class="pregunta"><p class="texto">18. "Are you an accountant?" (No)</p><div class="opciones">
+<label><input type="radio" name="q18" value="a"> a) No, I'm not.</label>
+<label><input type="radio" name="q18" value="b"> b) No, I amn't.</label>
+<label><input type="radio" name="q18" value="c"> c) No, I not.</label>
+<label><input type="radio" name="q18" value="d"> d) No, you aren't.</label>
+</div></div>
+
+<div class="pregunta"><p class="texto">19. "Is your mom a physician?" (Yes)</p><div class="opciones">
+<label><input type="radio" name="q19" value="a"> a) Yes, she is.</label>
+<label><input type="radio" name="q19" value="b"> b) Yes, he is.</label>
+<label><input type="radio" name="q19" value="c"> c) Yes, she's.</label>
+<label><input type="radio" name="q19" value="d"> d) Yes, she are.</label>
+</div></div>
+
+<div class="pregunta"><p class="texto">20. "What do you do?"</p><div class="opciones">
+<label><input type="radio" name="q20" value="a"> a) I'm fine, thanks.</label>
+<label><input type="radio" name="q20" value="b"> b) I'm 17 years old.</label>
+<label><input type="radio" name="q20" value="c"> c) I'm a student.</label>
+<label><input type="radio" name="q20" value="d"> d) I'm from Mexico.</label>
+</div></div>
+
+<h2>VI. POSSESSIVE ADJECTIVES (pp. 60, 62)</h2>
+<div class="pregunta"><p class="texto">21. This is my sister. ___ name is Maria.</p><div class="opciones">
+<label><input type="radio" name="q21" value="a"> a) Their</label>
+<label><input type="radio" name="q21" value="b"> b) Her</label>
+<label><input type="radio" name="q21" value="c"> c) His</label>
+<label><input type="radio" name="q21" value="d"> d) Its</label>
+</div></div>
+
+<div class="pregunta"><p class="texto">22. We are students. ___ teacher is Mr. López.</p><div class="opciones">
+<label><input type="radio" name="q22" value="a"> a) Their</label>
+<label><input type="radio" name="q22" value="b"> b) My</label>
+<label><input type="radio" name="q22" value="c"> c) Our</label>
+<label><input type="radio" name="q22" value="d"> d) Your</label>
+</div></div>
+
+<div class="pregunta"><p class="texto">23. The dog is in ___ house.</p><div class="opciones">
+<label><input type="radio" name="q23" value="a"> a) it's</label>
+<label><input type="radio" name="q23" value="b"> b) its'</label>
+<label><input type="radio" name="q23" value="c"> c) it</label>
+<label><input type="radio" name="q23" value="d"> d) its</label>
+</div></div>
+
+<div class="pregunta"><p class="texto">24. These are my best friends. ___ names are George and Luke.</p><div class="opciones">
+<label><input type="radio" name="q24" value="a"> a) They're</label>
+<label><input type="radio" name="q24" value="b"> b) There</label>
+<label><input type="radio" name="q24" value="c"> c) Their</label>
+<label><input type="radio" name="q24" value="d"> d) Them</label>
+</div></div>
+
+<h2>VII. MONTHS, SEASONS AND WH-QUESTIONS (pp. 64, 66)</h2>
+<div class="pregunta"><p class="texto">25. Which sentence is written correctly?</p><div class="opciones">
+<label><input type="radio" name="q25" value="a"> a) My birthday is in march, in spring.</label>
+<label><input type="radio" name="q25" value="b"> b) My birthday is in March, in spring.</label>
+<label><input type="radio" name="q25" value="c"> c) My birthday is in March, in Spring.</label>
+<label><input type="radio" name="q25" value="d"> d) My birthday is in march, in Spring.</label>
+</div></div>
+
+<div class="pregunta"><p class="texto">26. "When is Christmas?"</p><div class="opciones">
+<label><input type="radio" name="q26" value="a"> a) It's in December 25th.</label>
+<label><input type="radio" name="q26" value="b"> b) It's on December 25th.</label>
+<label><input type="radio" name="q26" value="c"> c) It's at December 25th.</label>
+<label><input type="radio" name="q26" value="d"> d) It's December 25th on.</label>
+</div></div>
+
+<div class="pregunta"><p class="texto">27. "___ is your mom?" — "She's at the hospital."</p><div class="opciones">
+<label><input type="radio" name="q27" value="a"> a) Where</label>
+<label><input type="radio" name="q27" value="b"> b) What time</label>
+<label><input type="radio" name="q27" value="c"> c) Who</label>
+<label><input type="radio" name="q27" value="d"> d) When</label>
+</div></div>
+
+<div class="pregunta"><p class="texto">28. Choose the question with the correct word order:</p><div class="opciones">
+<label><input type="radio" name="q28" value="a"> a) Is where the bank?</label>
+<label><input type="radio" name="q28" value="b"> b) Where is the bank?</label>
+<label><input type="radio" name="q28" value="c"> c) Where the bank is?</label>
+<label><input type="radio" name="q28" value="d"> d) The bank where is?</label>
+</div></div>
+
+<h2>VIII. PLACES IN THE COMMUNITY (p. 68)</h2>
+<div class="pregunta"><p class="texto">29. You buy medicine at the:</p><div class="opciones">
+<label><input type="radio" name="q29" value="a"> a) stadium</label>
+<label><input type="radio" name="q29" value="b"> b) gym</label>
+<label><input type="radio" name="q29" value="c"> c) bakery</label>
+<label><input type="radio" name="q29" value="d"> d) pharmacy</label>
+</div></div>
+
+<div class="pregunta"><p class="texto">30. You buy pencils, notebooks and paper at the:</p><div class="opciones">
+<label><input type="radio" name="q30" value="a"> a) hardware store</label>
+<label><input type="radio" name="q30" value="b"> b) gas station</label>
+<label><input type="radio" name="q30" value="c"> c) butcher shop</label>
+<label><input type="radio" name="q30" value="d"> d) stationery store</label>
+</div></div>
+
+<button type="submit" id="enviar">
+  <span id="btnText">Enviar respuestas</span>
+  <span id="spinner" class="spinner" hidden></span>
+</button>
+<p id="mensaje"></p>
+
+</form>
+
+<footer>Fin del examen. Revisa tus respuestas antes de entregar.</footer>
+
+</div>
+
+<script>
+  // Reemplaza esta URL con la de tu implementación de Google Apps Script (Deploy > Web app).
+  var SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwTiO6rBDB6VISPOdxv9iTWbddvR3Uu15u_3ia2dK-WNKcrqYHDFmqs25nTwZQyGYmEGQ/exec";
+  var TOTAL_PREGUNTAS = 30;
+
+  var form = document.getElementById('examForm');
+  var boton = document.getElementById('enviar');
+  var btnText = document.getElementById('btnText');
+  var spinner = document.getElementById('spinner');
+  var mensaje = document.getElementById('mensaje');
+
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    mensaje.textContent = '';
+    mensaje.style.color = '#c0392b';
+
+    if (SCRIPT_URL.indexOf('http') !== 0) {
+      mensaje.textContent = 'El formulario aún no está conectado a la hoja de respuestas. Avisa a tu profesor.';
+      return;
+    }
+
+    // Validar nombre
+    var camposNombre = ['apellido_paterno', 'apellido_materno', 'nombres'];
+    var faltanNombre = [];
+    camposNombre.forEach(function (campo) {
+      var input = form.querySelector('[name="' + campo + '"]');
+      var vacio = input.value.trim() === '';
+      input.classList.toggle('campo-error', vacio);
+      if (vacio) faltanNombre.push(campo);
+    });
+
+    // Validar que todas las preguntas estén contestadas
+    var preguntasSinResponder = [];
+    for (var i = 1; i <= TOTAL_PREGUNTAS; i++) {
+      var marcado = form.querySelector('input[name="q' + i + '"]:checked');
+      var contenedor = document.querySelector('.pregunta:has(input[name="q' + i + '"])');
+      if (!marcado) {
+        preguntasSinResponder.push(i);
+        if (contenedor) contenedor.classList.add('sin-responder');
+      } else if (contenedor) {
+        contenedor.classList.remove('sin-responder');
+      }
+    }
+
+    if (faltanNombre.length > 0 || preguntasSinResponder.length > 0) {
+      var partes = [];
+      if (faltanNombre.length > 0) {
+        partes.push('Completa tu Apellido Paterno, Apellido Materno y Nombre(s).');
+      }
+      if (preguntasSinResponder.length > 0) {
+        partes.push('Te faltan por contestar las preguntas: ' + preguntasSinResponder.join(', ') + '.');
+      }
+      mensaje.textContent = partes.join('\n');
+      var primero = preguntasSinResponder.length > 0
+        ? document.querySelector('.pregunta.sin-responder')
+        : form.querySelector('.campo-error');
+      if (primero) primero.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
+
+    boton.disabled = true;
+    btnText.textContent = 'Enviando...';
+    spinner.hidden = false;
+
+    var formData = new FormData(form);
+
+    fetch(SCRIPT_URL, {
+      method: 'POST',
+      mode: 'no-cors',
+      body: formData
+    }).then(function () {
+      spinner.hidden = true;
+      mensaje.style.color = '#27ae60';
+      mensaje.textContent = '¡Gracias! Tus respuestas fueron enviadas correctamente.';
+      btnText.textContent = 'Enviado';
+    }).catch(function () {
+      spinner.hidden = true;
+      mensaje.style.color = '#c0392b';
+      mensaje.textContent = 'Hubo un error al enviar. Intenta de nuevo.';
+      boton.disabled = false;
+      btnText.textContent = 'Enviar respuestas';
+    });
+  });
+</script>
+
+</body>
+</html>
